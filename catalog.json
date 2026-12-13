@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "updated": "2026-12-13",
+  "themes": [
+    {
+      "id": "IV0000-THFG00001_00-MIDNIGHTPURPLE01",
+      "name": "Midnight Purple",
+      "author": "ThemeForge",
+      "url": "https://fcplaystation13-sys.github.io/ps4-themes/themes/midnight-purple.pkg",
+      "icon": "https://fcplaystation13-sys.github.io/ps4-themes/icons/midnight-purple.png",
+      "size": 6619136,
+      "desc": "Deep purple gradient theme"
+    },
+    {
+      "id": "IV0000-THFG00002_00-NEONRETROWAVE001",
+      "name": "Neon Retrowave",
+      "author": "ThemeForge",
+      "url": "https://fcplaystation13-sys.github.io/ps4-themes/themes/neon-retrowave.pkg",
+      "icon": "https://fcplaystation13-sys.github.io/ps4-themes/icons/neon-retrowave.png",
+      "size": 6619136,
+      "desc": "Synthwave pink-to-purple sunset gradient"
+    },
+    {
+      "id": "IV0000-THFG00003_00-MINIMALDARKKK001",
+      "name": "Minimal Dark",
+      "author": "ThemeForge",
+      "url": "https://fcplaystation13-sys.github.io/ps4-themes/themes/minimal-dark.pkg",
+      "icon": "https://fcplaystation13-sys.github.io/ps4-themes/icons/minimal-dark.png",
+      "size": 6619136,
+      "desc": "Clean near-black theme with blue tint"
+    }
+  ]
+}
